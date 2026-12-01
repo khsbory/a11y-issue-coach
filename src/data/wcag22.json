@@ -1,0 +1,387 @@
+[
+  {
+    "id": "1.1.1",
+    "name": "Non-text Content",
+    "level": "A",
+    "description": "Provide equivalent text alternatives for non-text content, with exceptions and special cases such as decoration and CAPTCHA.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html"
+  },
+  {
+    "id": "1.2.1",
+    "name": "Audio-only and Video-only (Prerecorded)",
+    "level": "A",
+    "description": "Provide equivalent alternatives for prerecorded audio-only or video-only content, unless it is a labeled alternative for text.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html"
+  },
+  {
+    "id": "1.2.2",
+    "name": "Captions (Prerecorded)",
+    "level": "A",
+    "description": "Caption prerecorded audio in synchronized media unless the media is a labeled alternative for text.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html"
+  },
+  {
+    "id": "1.2.3",
+    "name": "Audio Description or Media Alternative (Prerecorded)",
+    "level": "A",
+    "description": "Provide audio description or a media alternative for prerecorded synchronized video unless it is a labeled alternative for text.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-or-media-alternative-prerecorded.html"
+  },
+  {
+    "id": "1.2.4",
+    "name": "Captions (Live)",
+    "level": "AA",
+    "description": "Caption live audio in synchronized media.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-live.html"
+  },
+  {
+    "id": "1.2.5",
+    "name": "Audio Description (Prerecorded)",
+    "level": "AA",
+    "description": "Provide audio description for prerecorded video in synchronized media.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html"
+  },
+  {
+    "id": "1.3.1",
+    "name": "Info and Relationships",
+    "level": "A",
+    "description": "Make information, structure, and relationships conveyed visually available programmatically or in text.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html"
+  },
+  {
+    "id": "1.3.2",
+    "name": "Meaningful Sequence",
+    "level": "A",
+    "description": "Expose a correct reading order when sequence affects meaning.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html"
+  },
+  {
+    "id": "1.3.3",
+    "name": "Sensory Characteristics",
+    "level": "A",
+    "description": "Do not rely solely on sensory cues such as shape, size, position, orientation, or sound in instructions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html"
+  },
+  {
+    "id": "1.3.4",
+    "name": "Orientation",
+    "level": "AA",
+    "description": "Allow operation in either display orientation unless one is essential.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/orientation.html"
+  },
+  {
+    "id": "1.3.5",
+    "name": "Identify Input Purpose",
+    "level": "AA",
+    "description": "Programmatically identify listed purposes for fields collecting user information when supported by the technology.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html"
+  },
+  {
+    "id": "1.4.1",
+    "name": "Use of Color",
+    "level": "A",
+    "description": "Do not use color as the only visual means of communicating information or distinguishing items.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  },
+  {
+    "id": "1.4.2",
+    "name": "Audio Control",
+    "level": "A",
+    "description": "Let users pause or stop audio that auto-plays for more than three seconds, or control its volume independently.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html"
+  },
+  {
+    "id": "1.4.3",
+    "name": "Contrast (Minimum)",
+    "level": "AA",
+    "description": "Provide at least 4.5:1 text contrast, or 3:1 for large text, subject to exceptions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  },
+  {
+    "id": "1.4.4",
+    "name": "Resize Text",
+    "level": "AA",
+    "description": "Allow text to resize to 200% without assistive technology or loss of content or functionality, except for captions and images of text.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"
+  },
+  {
+    "id": "1.4.5",
+    "name": "Images of Text",
+    "level": "AA",
+    "description": "Use text instead of images of text when the presentation can be achieved with the technology, unless customizable or essential.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html"
+  },
+  {
+    "id": "1.4.10",
+    "name": "Reflow",
+    "level": "AA",
+    "description": "Support reflow without loss or two-dimensional scrolling at the specified viewport sizes unless two-dimensional layout is necessary.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+  },
+  {
+    "id": "1.4.11",
+    "name": "Non-text Contrast",
+    "level": "AA",
+    "description": "Provide at least 3:1 contrast against adjacent colors for essential visual information in controls, states, and graphics, subject to exceptions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  },
+  {
+    "id": "1.4.12",
+    "name": "Text Spacing",
+    "level": "AA",
+    "description": "Preserve content and functionality when users apply the specified text spacing overrides.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html"
+  },
+  {
+    "id": "1.4.13",
+    "name": "Content on Hover or Focus",
+    "level": "AA",
+    "description": "Make applicable extra content shown on hover or focus dismissible, hoverable, and persistent, subject to exceptions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html"
+  },
+  {
+    "id": "2.1.1",
+    "name": "Keyboard",
+    "level": "A",
+    "description": "Make functionality keyboard operable without timed keystrokes unless the underlying function requires path-dependent input.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+  },
+  {
+    "id": "2.1.2",
+    "name": "No Keyboard Trap",
+    "level": "A",
+    "description": "Let users move keyboard focus away from any component it enters, and explain nonstandard exit methods.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html"
+  },
+  {
+    "id": "2.1.4",
+    "name": "Character Key Shortcuts",
+    "level": "A",
+    "description": "Allow single-character shortcuts to be disabled or remapped, or enable them only while the component has focus.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html"
+  },
+  {
+    "id": "2.2.1",
+    "name": "Timing Adjustable",
+    "level": "A",
+    "description": "Let users turn off, adjust, or extend content time limits unless an exception applies.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html"
+  },
+  {
+    "id": "2.2.2",
+    "name": "Pause, Stop, Hide",
+    "level": "A",
+    "description": "Offer control over qualifying automatically moving, blinking, scrolling, or updating content unless essential.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html"
+  },
+  {
+    "id": "2.3.1",
+    "name": "Three Flashes or Below Threshold",
+    "level": "A",
+    "description": "Avoid more than three flashes per second unless below the applicable flash thresholds.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+  },
+  {
+    "id": "2.4.1",
+    "name": "Bypass Blocks",
+    "level": "A",
+    "description": "Provide a way to bypass blocks repeated across multiple web pages.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html"
+  },
+  {
+    "id": "2.4.2",
+    "name": "Page Titled",
+    "level": "A",
+    "description": "Give web pages titles describing their topic or purpose.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html"
+  },
+  {
+    "id": "2.4.3",
+    "name": "Focus Order",
+    "level": "A",
+    "description": "Preserve meaning and operability in sequential focus navigation.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html"
+  },
+  {
+    "id": "2.4.4",
+    "name": "Link Purpose (In Context)",
+    "level": "A",
+    "description": "Make each link purpose clear from its text or programmatically determined context, unless generally ambiguous.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"
+  },
+  {
+    "id": "2.4.5",
+    "name": "Multiple Ways",
+    "level": "AA",
+    "description": "Provide more than one way to find pages within a set, except for steps or results of a process.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html"
+  },
+  {
+    "id": "2.4.6",
+    "name": "Headings and Labels",
+    "level": "AA",
+    "description": "Use headings and labels that describe their topic or purpose.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html"
+  },
+  {
+    "id": "2.4.7",
+    "name": "Focus Visible",
+    "level": "AA",
+    "description": "Provide a visible focus indicator in a keyboard-operable mode.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"
+  },
+  {
+    "id": "2.4.11",
+    "name": "Focus Not Obscured (Minimum)",
+    "level": "AA",
+    "description": "Ensure author-created content does not entirely hide the focused control.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+  },
+  {
+    "id": "2.5.1",
+    "name": "Pointer Gestures",
+    "level": "A",
+    "description": "Provide a single-pointer, non-path-based alternative for multipoint or path-based gestures unless essential.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html"
+  },
+  {
+    "id": "2.5.2",
+    "name": "Pointer Cancellation",
+    "level": "A",
+    "description": "Avoid triggering single-pointer actions on down events, or provide cancellation, undo, or reversal unless essential.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html"
+  },
+  {
+    "id": "2.5.3",
+    "name": "Label in Name",
+    "level": "A",
+    "description": "Include the visible label text in the accessible name of a control with a text label.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html"
+  },
+  {
+    "id": "2.5.4",
+    "name": "Motion Actuation",
+    "level": "A",
+    "description": "Provide controls as alternatives to motion activation and allow motion response to be disabled, subject to exceptions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/motion-actuation.html"
+  },
+  {
+    "id": "2.5.7",
+    "name": "Dragging Movements",
+    "level": "AA",
+    "description": "Offer a single-pointer alternative without dragging unless dragging is essential or provided by an unmodified user agent.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+  },
+  {
+    "id": "2.5.8",
+    "name": "Target Size (Minimum)",
+    "level": "AA",
+    "description": "Give pointer targets at least 24 by 24 CSS pixels or meet an exception such as sufficient spacing.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+  },
+  {
+    "id": "3.1.1",
+    "name": "Language of Page",
+    "level": "A",
+    "description": "Make the default human language of each page programmatically determinable.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html"
+  },
+  {
+    "id": "3.1.2",
+    "name": "Language of Parts",
+    "level": "AA",
+    "description": "Mark language changes in passages or phrases programmatically, subject to exceptions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html"
+  },
+  {
+    "id": "3.2.1",
+    "name": "On Focus",
+    "level": "A",
+    "description": "Do not initiate a change of context merely because a component receives focus.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html"
+  },
+  {
+    "id": "3.2.2",
+    "name": "On Input",
+    "level": "A",
+    "description": "Do not automatically change context when a setting changes unless users were advised beforehand.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/on-input.html"
+  },
+  {
+    "id": "3.2.3",
+    "name": "Consistent Navigation",
+    "level": "AA",
+    "description": "Keep repeated navigation in the same relative order unless the user initiates a change.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html"
+  },
+  {
+    "id": "3.2.4",
+    "name": "Consistent Identification",
+    "level": "AA",
+    "description": "Identify components with the same function consistently within a set of pages.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html"
+  },
+  {
+    "id": "3.2.6",
+    "name": "Consistent Help",
+    "level": "A",
+    "description": "Keep repeated help mechanisms in the same relative order unless the user initiates a change.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html"
+  },
+  {
+    "id": "3.3.1",
+    "name": "Error Identification",
+    "level": "A",
+    "description": "Identify detected input errors and describe them to the user in text.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html"
+  },
+  {
+    "id": "3.3.2",
+    "name": "Labels or Instructions",
+    "level": "A",
+    "description": "Provide labels or instructions when content requires user input.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html"
+  },
+  {
+    "id": "3.3.3",
+    "name": "Error Suggestion",
+    "level": "AA",
+    "description": "Suggest corrections for detected input errors when known, unless doing so jeopardizes security or purpose.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html"
+  },
+  {
+    "id": "3.3.4",
+    "name": "Error Prevention (Legal, Financial, Data)",
+    "level": "AA",
+    "description": "Make covered legal, financial, or data submissions reversible, checked, or reviewable before finalization.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html"
+  },
+  {
+    "id": "3.3.7",
+    "name": "Redundant Entry",
+    "level": "A",
+    "description": "Auto-populate or make selectable information already provided in the same process, subject to exceptions.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html"
+  },
+  {
+    "id": "3.3.8",
+    "name": "Accessible Authentication (Minimum)",
+    "level": "AA",
+    "description": "Avoid requiring cognitive tests for authentication unless an alternative, assistance mechanism, or specified exception applies.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html"
+  },
+  {
+    "id": "4.1.2",
+    "name": "Name, Role, Value",
+    "level": "A",
+    "description": "Expose control names and roles, support programmatic setting of user-settable states and values, and expose changes to assistive technology.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html"
+  },
+  {
+    "id": "4.1.3",
+    "name": "Status Messages",
+    "level": "AA",
+    "description": "Make status messages available to assistive technology without moving focus to them.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  }
+]

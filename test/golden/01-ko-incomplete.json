@@ -1,0 +1,12 @@
+{
+  "input": {
+    "summary": "버튼이 안 읽혀요",
+    "description": "",
+    "answers": {}
+  },
+  "expected": {
+    "ids": [],
+    "severity": "undetermined",
+    "undetermined": true
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "symptoms": [
+    {
+      "value": "not-announced",
+      "label": "Not announced"
+    },
+    {
+      "value": "unclear-name",
+      "label": "Wrong or unclear name"
+    },
+    {
+      "value": "cannot-reach",
+      "label": "Cannot reach with keyboard or swipe"
+    },
+    {
+      "value": "cannot-activate",
+      "label": "Cannot activate"
+    },
+    {
+      "value": "focus",
+      "label": "Focus lost or jumps"
+    },
+    {
+      "value": "contrast",
+      "label": "Low contrast or hard to see"
+    },
+    {
+      "value": "timing",
+      "label": "Time limit or auto-change"
+    },
+    {
+      "value": "other",
+      "label": "Other"
+    }
+  ],
+  "assistive": [
+    "VoiceOver (macOS)",
+    "VoiceOver (iOS)",
+    "TalkBack",
+    "NVDA",
+    "JAWS",
+    "Keyboard only",
+    "Screen magnifier",
+    "None",
+    "Other"
+  ],
+  "severityNote": "Severity uses this consultant's 4-level scale; WCAG itself defines A/AA/AAA levels, not severity.",
+  "severities": [
+    {
+      "value": 1,
+      "label": "1 Critical — the task cannot be completed"
+    },
+    {
+      "value": 2,
+      "label": "2 Moderate — completed only with significant difficulty or a workaround"
+    },
+    {
+      "value": 3,
+      "label": "3 Minor — inconvenient but the task can be completed"
+    },
+    {
+      "value": 4,
+      "label": "4 Advisory — best-practice improvement"
+    }
+  ],
+  "rules": [
+    {
+      "id": "4.1.3",
+      "symptoms": [
+        "not-announced"
+      ],
+      "fallback": false,
+      "keywords": [
+        "status not announced",
+        "status is not announced",
+        "confirmation not announced",
+        "상태가 안 읽",
+        "완료 알림이 안 읽",
+        "상태 메시지가 읽히지"
+      ],
+      "why": "A status message that is not announced can leave the result of an action unknown.",
+      "fix": "Expose updates from {element} through a persistent status region (for example, role=\"status\") without moving focus.",
+      "verify": "Perform the action with a screen reader and check that the status is announced without moving focus."
+    },
+    {
+      "id": "4.1.2",
+      "symptoms": [
+        "unclear-name"
+      ],
+      "fallback": true,
+      "keywords": [
+        "unlabeled",
+        "unlabelled",
+        "no accessible name",
+        "wrong name",
+        "unclear name",
+        "wrong label",
+        "이름 없는",
+        "이름이 없",
+        "이름이 틀",
+        "레이블이 없",
+        "라벨이 없"
+      ],
+      "why": "A missing, unclear, or unexposed control name, role, or state could account for the reported announcement.",
+      "fix": "For a control such as {element}, use native semantics and give it a meaningful accessible name: prefer visible text or aria-labelledby, and use aria-label for an icon-only button without visible text. Keep exposed states in sync if applicable.",
+      "verify": "In the affected environment, reach the control with a screen reader and check whether its purpose, role, and applicable state can be identified."
+    },
+    {
+      "id": "4.1.2",
+      "symptoms": [
+        "not-announced"
+      ],
+      "fallback": true,
+      "keywords": [
+        "not read",
+        "not announced",
+        "isn’t announced",
+        "isn't announced",
+        "does not announce",
+        "안 읽혀",
+        "읽지 않",
+        "읽히지 않",
+        "안 읽어",
+        "알려주지 않"
+      ],
+      "why": "A missing, unclear, or unexposed control name, role, or state could account for the reported announcement.",
+      "fix": "For a control such as {element}, use native semantics and give it a meaningful accessible name: prefer visible text or aria-labelledby, and use aria-label for an icon-only button without visible text. Keep exposed states in sync if applicable.",
+      "verify": "In the affected environment, reach the control with a screen reader and check whether its purpose, role, and applicable state can be identified."
+    },
+    {
+      "id": "2.1.2",
+      "symptoms": [
+        "cannot-reach",
+        "focus"
+      ],
+      "fallback": false,
+      "keywords": [
+        "keyboard trap",
+        "cannot tab out",
+        "can't tab out",
+        "키보드 함정",
+        "탭으로 빠져나갈 수 없",
+        "탭으로 나갈 수 없"
+      ],
+      "why": "The report describes difficulty moving keyboard focus away from a component.",
+      "fix": "Keep an accessible keyboard exit from {element}; document any nonstandard exit method.",
+      "verify": "Enter with the keyboard, then verify that a keyboard user can leave the component and continue."
+    },
+    {
+      "id": "2.4.11",
+      "symptoms": [
+        "focus"
+      ],
+      "fallback": false,
+      "keywords": [
+        "focus is obscured",
+        "focus obscured",
+        "focused control is hidden",
+        "포커스가 가려",
+        "포커스 요소가 가려"
+      ],
+      "why": "A sticky element or overlay may entirely obscure the focused component.",
+      "fix": "Adjust scrolling or layout around {element} so author-created overlays cannot entirely cover the focused control.",
+      "verify": "Tab forward and backward at relevant viewport sizes and verify the focused control is never entirely covered."
+    },
+    {
+      "id": "2.4.3",
+      "symptoms": [
+        "focus"
+      ],
+      "fallback": true,
+      "keywords": [
+        "focus lost",
+        "focus is lost",
+        "focus disappears",
+        "focus jumps",
+        "loses focus",
+        "포커스가 사라",
+        "포커스를 잃",
+        "포커스가 튀",
+        "포커스가 이동해 버",
+        "탭 순서가 이상",
+        "탭 순서가 꼬"
+      ],
+      "why": "Lost or unexpected focus may interrupt a meaningful, operable sequence.",
+      "fix": "Keep {element} in logical DOM order, and restore focus to a meaningful control if the focused item is removed or a dialog closes.",
+      "verify": "Walk through the task with Tab and Shift+Tab and check where focus goes after each interaction."
+    },
+    {
+      "id": "2.4.7",
+      "symptoms": [
+        "focus"
+      ],
+      "fallback": true,
+      "keywords": [
+        "no focus indicator",
+        "focus indicator disappears",
+        "focus ring is missing",
+        "no focus ring",
+        "포커스 표시가 없",
+        "포커스 표시가 사라",
+        "포커스 테두리가 안 보"
+      ],
+      "why": "If keyboard focus remains on the control but its indicator disappears or is missing, the visible focus requirement may apply.",
+      "fix": "Preserve the native focus outline or apply a visible :focus-visible style to {element}.",
+      "verify": "Use Tab and Shift+Tab and verify that the focused component always has a visible indicator."
+    },
+    {
+      "id": "2.1.1",
+      "symptoms": [
+        "cannot-activate",
+        "cannot-reach"
+      ],
+      "fallback": true,
+      "keywords": [
+        "cannot activate",
+        "can't activate",
+        "keyboard does not activate",
+        "mouse only",
+        "not keyboard accessible",
+        "cannot reach",
+        "can't reach",
+        "cannot tab to",
+        "can't tab to",
+        "tab skips",
+        "skipped by tab",
+        "swipe skips",
+        "키보드로 실행 불가",
+        "키보드로 실행할 수 없",
+        "키보드로 실행이 안",
+        "키보드로 작동하지 않",
+        "탭으로 접근할 수 없",
+        "탭으로 접근 불가",
+        "탭으로 이동할 수 없",
+        "탭에서 건너",
+        "스와이프로 접근할 수 없"
+      ],
+      "why": "If the affected functionality is not reachable or operable from a keyboard, it may not satisfy keyboard operability.",
+      "fix": "Use an appropriate native control for {element}; keep it in the tab sequence and use native keyboard activation, not a pointer-only handler.",
+      "verify": "Complete the affected interaction without a pointer, using Tab and the control’s expected activation keys."
+    },
+    {
+      "id": "1.4.11",
+      "symptoms": [
+        "contrast"
+      ],
+      "fallback": true,
+      "keywords": [
+        "low non-text contrast",
+        "non-text contrast",
+        "icon contrast",
+        "border contrast",
+        "아이콘 대비",
+        "테두리 대비"
+      ],
+      "why": "If the affected visual cue identifies a control, state, or meaningful graphic, non-text contrast may apply.",
+      "fix": "Increase {element}’s essential visual contrast to at least 3:1 against adjacent colors where required.",
+      "verify": "Measure required control, state, and graphic cues against their adjacent colors."
+    },
+    {
+      "id": "1.4.3",
+      "symptoms": [
+        "contrast"
+      ],
+      "fallback": true,
+      "keywords": [
+        "low contrast",
+        "poor contrast",
+        "hard to see",
+        "hard to read",
+        "대비가 낮",
+        "대비가 약",
+        "대비 부족",
+        "텍스트 대비",
+        "색상 대비",
+        "흐려서 잘 안 보"
+      ],
+      "why": "Insufficient contrast between text and its background could account for the reported readability problem.",
+      "fix": "Measure and adjust {element}’s foreground and background colors to reach at least 4.5:1 for normal text and 3:1 for large text where required.",
+      "verify": "Measure the text contrast against the actual rendered background in each affected state."
+    },
+    {
+      "id": "2.2.2",
+      "symptoms": [
+        "timing"
+      ],
+      "fallback": true,
+      "keywords": [
+        "auto-change",
+        "auto-rotates",
+        "auto-rotating",
+        "automatically updates",
+        "auto-scroll",
+        "자동 변경",
+        "자동으로 바뀌",
+        "자동 갱신",
+        "자동 스크롤"
+      ],
+      "why": "Automatically changing content may need controls to pause, stop, hide, or adjust it.",
+      "fix": "Provide an accessible pause, stop, or hide control for qualifying changes to {element}, or let users control the update frequency where applicable.",
+      "verify": "Leave the content running, then verify that the relevant controls stop changes long enough to complete the task."
+    },
+    {
+      "id": "2.2.1",
+      "symptoms": [
+        "timing"
+      ],
+      "fallback": true,
+      "keywords": [
+        "time limit",
+        "timed out",
+        "times out",
+        "timeout",
+        "시간 제한",
+        "시간 초과",
+        "시간이 초과"
+      ],
+      "why": "A content-imposed time limit may prevent completion unless it can be adjusted.",
+      "fix": "Give users a way to turn off, adjust, or extend the time limit on {element} where required.",
+      "verify": "Trigger the time limit and test the available adjustment or extension using the affected input method."
+    }
+  ]
+}

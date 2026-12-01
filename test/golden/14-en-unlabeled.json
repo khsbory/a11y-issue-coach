@@ -1,0 +1,24 @@
+{
+  "input": {
+    "summary": "The optional toolbar shortcut has an unclear name",
+    "answers": {
+      "action": "open preferences",
+      "assistive": "NVDA",
+      "completion": "improvement",
+      "element": "the toolbar shortcut",
+      "barrier": "has a vague label"
+    }
+  },
+  "expected": {
+    "ids": [
+      "4.1.2"
+    ],
+    "undetermined": false,
+    "severity": 4
+  },
+  "problem": [
+    "NVDA users can open preferences without a barrier; the change is an improvement only.",
+    "Observation: the toolbar shortcut has a vague label.",
+    "Impact if not fixed: Without the improvement, NVDA users can continue to open preferences independently."
+  ]
+}

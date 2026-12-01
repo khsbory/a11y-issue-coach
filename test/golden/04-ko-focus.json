@@ -1,0 +1,26 @@
+{
+  "input": {
+    "summary": "포커스가 사라져요",
+    "description": "",
+    "answers": {
+      "action": "edit a filter",
+      "element": "the filter dialog",
+      "assistive": "NVDA",
+      "completion": "minor",
+      "barrier": "loses focus on closing"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.4.3",
+      "2.4.7"
+    ],
+    "severity": 3,
+    "undetermined": false
+  },
+  "problem": [
+    "NVDA users can edit a filter, but with minor inconvenience.",
+    "This is because the filter dialog loses focus on closing.",
+    "Impact if not fixed: Without a fix, NVDA users face the same inconvenience each time they edit a filter."
+  ]
+}

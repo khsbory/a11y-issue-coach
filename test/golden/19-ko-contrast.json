@@ -1,0 +1,25 @@
+{
+  "input": {
+    "summary": "선택 테두리 대비가 낮아요",
+    "answers": {
+      "action": "check the selected option",
+      "assistive": "Screen magnifier",
+      "completion": "improvement",
+      "element": "the selection outline",
+      "barrier": "has low contrast"
+    }
+  },
+  "expected": {
+    "ids": [
+      "1.4.11",
+      "1.4.3"
+    ],
+    "undetermined": false,
+    "severity": 4
+  },
+  "problem": [
+    "Screen magnifier users can check the selected option without a barrier; the change is an improvement only.",
+    "Observation: the selection outline has low contrast.",
+    "Impact if not fixed: Without the improvement, Screen magnifier users can continue to check the selected option independently."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "input": {
+    "summary": "텍스트 대비가 낮아요",
+    "description": "",
+    "answers": {
+      "action": "read the total",
+      "element": "the total text",
+      "assistive": "Screen magnifier",
+      "completion": "minor",
+      "barrier": "has low contrast"
+    }
+  },
+  "expected": {
+    "ids": [
+      "1.4.3",
+      "1.4.11"
+    ],
+    "severity": 3,
+    "undetermined": false
+  },
+  "problem": [
+    "Screen magnifier users can read the total, but with minor inconvenience.",
+    "This is because the total text has low contrast.",
+    "Impact if not fixed: Without a fix, Screen magnifier users face the same inconvenience each time they read the total."
+  ]
+}

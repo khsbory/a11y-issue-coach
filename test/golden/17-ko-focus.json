@@ -1,0 +1,25 @@
+{
+  "input": {
+    "summary": "필터를 닫으면 포커스가 사라져요",
+    "answers": {
+      "action": "review the filtered results",
+      "assistive": "VoiceOver (iOS)",
+      "completion": "minor",
+      "element": "the filter dialog",
+      "barrier": "does not return focus to its opener"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.4.3",
+      "2.4.7"
+    ],
+    "undetermined": false,
+    "severity": 3
+  },
+  "problem": [
+    "VoiceOver (iOS) users can review the filtered results, but with minor inconvenience.",
+    "This is because the filter dialog does not return focus to its opener.",
+    "Impact if not fixed: Without a fix, VoiceOver (iOS) users face the same inconvenience each time they review the filtered results."
+  ]
+}

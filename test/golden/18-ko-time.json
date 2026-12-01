@@ -1,0 +1,26 @@
+{
+  "input": {
+    "summary": "결제 화면에서 시간 초과가 발생해요",
+    "answers": {
+      "action": "enter the payment details",
+      "assistive": "JAWS",
+      "completion": "workaround",
+      "element": "the payment form",
+      "barrier": "times out before card entry is complete",
+      "workaround": "requesting more time before entering card details"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.2.1",
+      "2.2.2"
+    ],
+    "undetermined": false,
+    "severity": 2
+  },
+  "problem": [
+    "JAWS users can enter the payment details only by requesting more time before entering card details.",
+    "This is because the payment form times out before card entry is complete.",
+    "Impact if not fixed: Without a fix, JAWS users must keep requesting more time before entering card details each time they need to enter the payment details."
+  ]
+}

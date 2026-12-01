@@ -1,0 +1,28 @@
+{
+  "input": {
+    "summary": "Keyboard focus is obscured by the sticky footer",
+    "description": "",
+    "answers": {
+      "action": "review the order",
+      "element": "the Review button",
+      "assistive": "Keyboard only",
+      "completion": "workaround",
+      "barrier": "is covered by the sticky footer when focused",
+      "workaround": "scrolling the page manually"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.4.11",
+      "2.4.3",
+      "2.4.7"
+    ],
+    "severity": 2,
+    "undetermined": false
+  },
+  "problem": [
+    "Keyboard-only users can review the order only by scrolling the page manually.",
+    "This is because the Review button is covered by the sticky footer when focused.",
+    "Impact if not fixed: Without a fix, Keyboard-only users must keep scrolling the page manually each time they need to review the order."
+  ]
+}

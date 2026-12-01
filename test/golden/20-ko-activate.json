@@ -1,0 +1,26 @@
+{
+  "input": {
+    "summary": "음성 입력으로 버튼을 실행할 수 없어요",
+    "answers": {
+      "action": "continue enrollment",
+      "symptom": "cannot-activate",
+      "inputMethod": "voice input",
+      "assistive": "None",
+      "completion": "blocked",
+      "element": "the Continue button",
+      "barrier": "does not respond to the reported voice command"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.1.1"
+    ],
+    "undetermined": false,
+    "severity": 1
+  },
+  "problem": [
+    "Users of voice input cannot continue enrollment.",
+    "This is because the Continue button does not respond to the reported voice command.",
+    "Impact if not fixed: Without a fix, Users of voice input cannot continue enrollment on their own; they must ask for help or give up."
+  ]
+}

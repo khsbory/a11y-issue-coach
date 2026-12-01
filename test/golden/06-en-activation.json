@@ -1,0 +1,26 @@
+{
+  "input": {
+    "summary": "Cannot activate the button with the keyboard",
+    "description": "I can complete the task with a workaround.",
+    "answers": {
+      "action": "send the message",
+      "element": "the Send button",
+      "assistive": "Keyboard only",
+      "completion": "workaround",
+      "barrier": "does not respond to keyboard activation",
+      "workaround": "using a mouse"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.1.1"
+    ],
+    "severity": 2,
+    "undetermined": false
+  },
+  "problem": [
+    "Keyboard-only users can send the message only by using a mouse.",
+    "This is because the Send button does not respond to keyboard activation.",
+    "Impact if not fixed: Without a fix, Keyboard-only users must keep using a mouse each time they need to send the message."
+  ]
+}

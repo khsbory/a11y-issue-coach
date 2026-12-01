@@ -1,0 +1,24 @@
+{
+  "input": {
+    "summary": "결제 버튼의 레이블이 없어요",
+    "answers": {
+      "action": "pay for the order",
+      "assistive": "TalkBack",
+      "completion": "blocked",
+      "element": "the Pay button",
+      "barrier": "has no accessible name"
+    }
+  },
+  "expected": {
+    "ids": [
+      "4.1.2"
+    ],
+    "undetermined": false,
+    "severity": 1
+  },
+  "problem": [
+    "TalkBack users cannot pay for the order.",
+    "This is because the Pay button has no accessible name.",
+    "Impact if not fixed: Without a fix, TalkBack users cannot pay for the order on their own; they must ask for help or give up."
+  ]
+}

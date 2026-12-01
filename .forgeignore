@@ -1,0 +1,12 @@
+.env.local
+.env.*.local
+.git/**
+.forge/**
+progress.json
+test/**
+M1-REPORT.md
+m1-evidence.json
+dist/**
+static/panel/**
+src/frontend/custom-panel.js
+progress-*.json

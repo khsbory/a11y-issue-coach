@@ -1,0 +1,24 @@
+{
+  "input": {
+    "summary": "Cannot activate Apply filters by keyboard",
+    "answers": {
+      "action": "apply the filters",
+      "assistive": "Keyboard only",
+      "completion": "blocked",
+      "element": "the Apply filters button",
+      "barrier": "does not respond to Enter or Space"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.1.1"
+    ],
+    "undetermined": false,
+    "severity": 1
+  },
+  "problem": [
+    "Keyboard-only users cannot apply the filters.",
+    "This is because the Apply filters button does not respond to Enter or Space.",
+    "Impact if not fixed: Without a fix, Keyboard-only users cannot apply the filters on their own; they must ask for help or give up."
+  ]
+}

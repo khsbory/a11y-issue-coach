@@ -1,0 +1,24 @@
+{
+  "input": {
+    "summary": "Tab skips the shipping options",
+    "answers": {
+      "action": "choose a shipping option",
+      "assistive": "JAWS",
+      "completion": "blocked",
+      "element": "the shipping options",
+      "barrier": "are skipped in the tab order"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.1.1"
+    ],
+    "undetermined": false,
+    "severity": 1
+  },
+  "problem": [
+    "JAWS users cannot choose a shipping option.",
+    "This is because the shipping options are skipped in the tab order.",
+    "Impact if not fixed: Without a fix, JAWS users cannot choose a shipping option on their own; they must ask for help or give up."
+  ]
+}

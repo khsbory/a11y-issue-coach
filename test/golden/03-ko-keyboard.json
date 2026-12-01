@@ -1,0 +1,25 @@
+{
+  "input": {
+    "summary": "키보드로 실행 불가",
+    "description": "작업을 완료할 수 없어요.",
+    "answers": {
+      "action": "submit the form",
+      "element": "the submit button",
+      "assistive": "Keyboard only",
+      "completion": "blocked",
+      "barrier": "does not respond to keyboard activation"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.1.1"
+    ],
+    "severity": 1,
+    "undetermined": false
+  },
+  "problem": [
+    "Keyboard-only users cannot submit the form.",
+    "This is because the submit button does not respond to keyboard activation.",
+    "Impact if not fixed: Without a fix, Keyboard-only users cannot submit the form on their own; they must ask for help or give up."
+  ]
+}

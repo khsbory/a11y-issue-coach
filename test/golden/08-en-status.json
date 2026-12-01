@@ -1,0 +1,27 @@
+{
+  "input": {
+    "summary": "Save status not announced",
+    "description": "",
+    "answers": {
+      "action": "confirm the save",
+      "element": "the save status",
+      "assistive": "NVDA",
+      "completion": "workaround",
+      "barrier": "is not announced",
+      "workaround": "reopening the record"
+    }
+  },
+  "expected": {
+    "ids": [
+      "4.1.3",
+      "4.1.2"
+    ],
+    "severity": 2,
+    "undetermined": false
+  },
+  "problem": [
+    "NVDA users can confirm the save only by reopening the record.",
+    "This is because the save status is not announced.",
+    "Impact if not fixed: Without a fix, NVDA users must keep reopening the record each time they need to confirm the save."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "input": {
+    "summary": "Keyboard trap in the dialog",
+    "description": "I cannot complete the task.",
+    "answers": {
+      "action": "finish checkout",
+      "element": "the shipping dialog",
+      "assistive": "Keyboard only",
+      "completion": "blocked",
+      "barrier": "traps keyboard focus"
+    }
+  },
+  "expected": {
+    "ids": [
+      "2.1.2",
+      "2.1.1"
+    ],
+    "severity": 1,
+    "undetermined": false
+  },
+  "problem": [
+    "Keyboard-only users cannot finish checkout.",
+    "This is because the shipping dialog traps keyboard focus.",
+    "Impact if not fixed: Without a fix, Keyboard-only users cannot finish checkout on their own; they must ask for help or give up."
+  ]
+}
