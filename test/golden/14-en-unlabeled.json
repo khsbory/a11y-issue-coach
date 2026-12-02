@@ -19,6 +19,6 @@
   "problem": [
     "NVDA users can open preferences without a barrier; the change is an improvement only.",
     "Observation: the toolbar shortcut has a vague label.",
-    "Impact if not fixed: Without the improvement, NVDA users can continue to open preferences independently."
+    "Expected benefit: NVDA users can already open preferences independently; the change addresses the reported observation."
   ]
 }

@@ -21,6 +21,6 @@
   "problem": [
     "VoiceOver (macOS) users can confirm the upload only by checking the uploads list.",
     "This is because the upload confirmation is not announced.",
-    "Impact if not fixed: Without a fix, VoiceOver (macOS) users must keep checking the uploads list each time they need to confirm the upload."
+    "Impact if not fixed: VoiceOver (macOS) users must keep checking the uploads list each time they need to confirm the upload."
   ]
 }

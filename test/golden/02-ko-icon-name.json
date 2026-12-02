@@ -21,6 +21,6 @@
   "problem": [
     "NVDA users can save the form only by opening the File menu.",
     "This is because the save icon button is not announced.",
-    "Impact if not fixed: Without a fix, NVDA users must keep opening the File menu each time they need to save the form."
+    "Impact if not fixed: NVDA users must keep opening the File menu each time they need to save the form."
   ]
 }

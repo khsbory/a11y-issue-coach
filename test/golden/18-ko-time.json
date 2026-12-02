@@ -21,6 +21,6 @@
   "problem": [
     "JAWS users can enter the payment details only by requesting more time before entering card details.",
     "This is because the payment form times out before card entry is complete.",
-    "Impact if not fixed: Without a fix, JAWS users must keep requesting more time before entering card details each time they need to enter the payment details."
+    "Impact if not fixed: JAWS users must keep requesting more time before entering card details each time they need to enter the payment details."
   ]
 }

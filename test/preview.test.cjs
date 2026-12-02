@@ -14,7 +14,7 @@ test('the Problem separates the completion claim, observed cause, and task impac
  assert.equal(p.problem,[
   'VoiceOver (macOS) users can save the form only by asking a sighted colleague to identify the button.',
   "This is because the Save icon button has no accessible name, so the screen reader announces only 'button'.",
-  'Impact if not fixed: Without a fix, VoiceOver (macOS) users must keep asking a sighted colleague to identify the button each time they need to save the form.',
+  'Impact if not fixed: VoiceOver (macOS) users must keep asking a sighted colleague to identify the button each time they need to save the form.',
  ].join('\n'));
  assert.match(p.fix,/name/i);
  assert.ok(p.verify);
@@ -41,6 +41,6 @@ test('a missing cause uses the reported symptom, not a placeholder or a guessed 
  assert.deepEqual(p.problem.split('\n'),[
   'VoiceOver (macOS) users cannot save the form.',
   'The screen reader does not announce the Save icon button.',
-  'Impact if not fixed: Without a fix, VoiceOver (macOS) users cannot save the form on their own; they must ask for help or give up.',
+  'Impact if not fixed: VoiceOver (macOS) users cannot save the form on their own; they must ask for help or give up.',
  ]);
 });

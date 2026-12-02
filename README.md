@@ -26,20 +26,19 @@ Optional Rovo interview -> Forge KVS issue draft -> same issue panel
 
 For an existing distribution, follow the [judge testing guide](TESTING.md). You need a Jira Cloud site and an authorized administrator to install the app. Use a sandbox issue to try posting.
 
-For local development, use Node.js 24 and npm. Run from the directory containing `manifest.yml`:
+For local development, use Node.js 24 and npm. To run Forge commands, [set up the Forge CLI](https://developer.atlassian.com/platform/forge/set-up-forge/) and use an account with access to the app's Forge development environment. The checked-in manifest points to an existing Forge app; a source checkout alone does not grant deploy access. Run from the directory containing `manifest.yml`:
 
 ```sh
 npm ci
 npm test
 npm run lint
 npm run build:panel
-
+forge lint
 ```
 
-The source manifest contains a placeholder Forge app ID. To deploy your own copy, [set up the Forge CLI](https://developer.atlassian.com/platform/forge/set-up-forge/), register your own Forge app, replace the placeholder with your registered app ID, and use a development site you are authorized to administer:
+Only authorized maintainers should deploy the existing app or install it on an approved development site:
 
 ```sh
-forge lint
 forge deploy -e development --non-interactive
 forge install -e development --site YOUR_APPROVED_JIRA_SITE --product jira --non-interactive
 ```
@@ -54,7 +53,11 @@ The app does not send issue or interview content outside Atlassian or call an ex
 
 The panel puts the result status above **Original report**. Separate level-three headings introduce the radio-option sets, including the two choices for posting approval. Text input is applied when the reviewer selects **Update suggestions**.
 
-In the 3.15.0 test with VoiceOver on macOS and Safari 27.0.1, the panel was reachable after all 10 reloads. Typing and tabbing out of five fields produced no full-panel rereads. Each tested update and the posting action still reread the panel once, but the result came first. The test posted one Jira comment (`84915`) and verified that reloading blocked a second post.
+In the macOS VoiceOver test with Safari 27.0.1 on development build 3.15.0 (the UI Kit baseline also shipped in production 2.3.0; production 2.4.0 retains that design but was not part of this VoiceOver run), the panel was reachable after all 10 reloads. Typing and tabbing out of five fields produced no full-panel rereads. Each tested update and the posting action still reread the panel once, but the result came first. The test posted one Jira comment (`84915`) and verified that reloading blocked a second post.
+
+Screen-reader testing was limited to VoiceOver on macOS with Safari 27.0.1; NVDA, JAWS, and Windows were not tested. The public link was used to reinstall on a test site; a first installation in an unrelated organization has not been verified.
+
+The keyboard-operable panel works without Rovo. For Best Agents, the manifest declares a Forge `rovo:agent` with `analyze-accessibility-issue` (GET, the same rules engine) and `save-confirmed-interview-v3` (UPDATE, an editable issue-specific draft only). The reviewer, not the agent, approves and posts the comment.
 
 See [why we returned to UI Kit](docs/build-story.md).
 

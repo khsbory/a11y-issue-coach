@@ -22,6 +22,6 @@
   "problem": [
     "TalkBack users can read the banner only by opening the announcements page.",
     "This is because the announcement banner changes automatically.",
-    "Impact if not fixed: Without a fix, TalkBack users must keep opening the announcements page each time they need to read the banner."
+    "Impact if not fixed: TalkBack users must keep opening the announcements page each time they need to read the banner."
   ]
 }

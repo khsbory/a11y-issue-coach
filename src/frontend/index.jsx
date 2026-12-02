@@ -199,7 +199,7 @@ function App(){
    <Heading as="h3">Environment</Heading>
    {rows.map(([label,key],i)=><Line key={key}>{`${label}: ${preview?.environment[i]?.[1]||'—'}`}</Line>)}
    <Heading as="h3">How to verify</Heading><Line long>{preview?.verify??'Not confirmed'}</Line>
-   <Pick name="approval" label="Posting confirmation" options={approval} value={review.approved?'approve':'pending'} disabled={frozen||!ready} change={approve}/>
+   {postedId?<><Heading as="h3">Posting confirmation</Heading><Text>{`Posted with approval (comment ${postedId}).`}</Text></>:<Pick name="approval" label="Posting confirmation" options={approval} value={review.approved?'approve':'pending'} disabled={frozen||!ready} change={approve}/>}
    <Button appearance="primary" isDisabled={!canPost} onClick={submit}>Add comment</Button>
    {postedId&&<Button onClick={()=>router.navigate(`/browse/${report.issue}?focusedCommentId=${postedId}#comment-${postedId}`)}>Open comment</Button>}
  </>;

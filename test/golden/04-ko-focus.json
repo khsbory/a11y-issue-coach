@@ -21,6 +21,6 @@
   "problem": [
     "NVDA users can edit a filter, but with minor inconvenience.",
     "This is because the filter dialog loses focus on closing.",
-    "Impact if not fixed: Without a fix, NVDA users face the same inconvenience each time they edit a filter."
+    "Impact if not fixed: NVDA users face the same inconvenience each time they edit a filter."
   ]
 }

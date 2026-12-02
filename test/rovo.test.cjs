@@ -21,6 +21,8 @@ test('the Forge manifest links the panel and both Rovo actions to public entry e
   const [agent] = modules['rovo:agent'] || [];
   assert.equal(agent?.key, 'a11y-coach-agent');
   assert.equal(agent.name, 'A11y Issue Coach');
+  assert.equal(modules['jira:issuePanel'][0].title, agent.name);
+  assert.match(agent.prompt, /Never print raw JSON/);
   const entry = readFileSync(require.resolve('../src/index.js'), 'utf8');
   const reexports = /^export\s*\{([^}]+)\}\s*from ['"]\.\/resolvers['"];?\s*$/.exec(entry)?.[1].split(',').map(name => name.trim());
   const handlers = fixture();

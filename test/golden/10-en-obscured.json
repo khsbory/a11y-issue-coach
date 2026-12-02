@@ -23,6 +23,6 @@
   "problem": [
     "Keyboard-only users can review the order only by scrolling the page manually.",
     "This is because the Review button is covered by the sticky footer when focused.",
-    "Impact if not fixed: Without a fix, Keyboard-only users must keep scrolling the page manually each time they need to review the order."
+    "Impact if not fixed: Keyboard-only users must keep scrolling the page manually each time they need to review the order."
   ]
 }

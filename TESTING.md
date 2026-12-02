@@ -8,7 +8,7 @@ See the [privacy notice](https://github.com/khsbory/a11y-issue-coach/blob/main/d
 
 Ask an authorized Jira Cloud administrator to use the installation link and select the test site. For the walkthrough, use an account that can browse and create issues in the project, add comments, and edit issues to add labels. Issue security can restrict access even if the project grants these permissions. The app asks for `read:jira-work`, `write:jira-work`, and `storage:app`; it uses your Jira permissions when reading or writing issues.
 
-Create three new test issues using the summaries and descriptions below. Use synthetic data. If possible, give the first issue a pre-existing label such as `judge-test` so you can check that posting preserves it. Open each issue and choose **a11y-issue-coach** from the issue's Apps controls.
+Create three new test issues using the summaries and descriptions below. Use synthetic data. If possible, give the first issue a pre-existing label such as `judge-test` so you can check that posting preserves it. Open each issue and look for **A11y Issue Coach** in the main issue view. If its heading is visible but the panel is collapsed, expand it using the panel control. If it is not listed in the issue body, open **View app actions** in the issue toolbar and select **A11y Issue Coach**. If the entry is absent, verify the app is installed for Jira on this site, then reload the issue.
 
 ## Three reports to try
 
@@ -46,6 +46,7 @@ On a site without Rovo, the interview and refresh controls are hidden. Enter the
 
 ## Known limitations
 
-- In the 3.15.0 test with VoiceOver and Safari 27.0.1 on macOS, Jira reread the full UI Kit panel once after each **Update suggestions** and after posting. The result was the first sentence each time, followed by the rest of the panel.
-- Question and confirmation titles are separate level-three headings. They can be reached by heading navigation, but VoiceOver did not announce them as radio-group names. **Posting confirmation** has two radio options: **Not approved** and **I approve this comment and its two labels**.
+- In the VoiceOver test with Safari 27.0.1 on macOS (development 3.15.0, the UI Kit baseline later shipped in production 2.3.0 and retained in 2.4.0), Jira reread the full UI Kit panel once after each **Update suggestions** and after posting. The result was the first sentence each time, followed by the rest of the panel.
+- That screen-reader test did not cover NVDA, JAWS, or Windows, or subsequent production changes. The public link was tested by reinstalling on a test site, not by a first install in an unrelated organization.
+- Question and confirmation titles are separate level-three headings. They can be reached by heading navigation, but VoiceOver did not announce them as radio-group names. Before posting, **Posting confirmation** has two radio options: **Not approved** and **I approve this comment and its two labels**. Current production replaces the options after posting with `Posted with approval (comment <ID>).`
 - A candidate is a suggestion backed by reported evidence. It is not a conformance finding. Severity is a consultant's task-impact scale: 1 critical, 2 moderate, 3 minor, 4 advisory. WCAG A/AA/AAA levels do not assign those severities.

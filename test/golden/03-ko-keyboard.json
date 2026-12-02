@@ -20,6 +20,6 @@
   "problem": [
     "Keyboard-only users cannot submit the form.",
     "This is because the submit button does not respond to keyboard activation.",
-    "Impact if not fixed: Without a fix, Keyboard-only users cannot submit the form on their own; they must ask for help or give up."
+    "Impact if not fixed: Keyboard-only users cannot submit the form on their own; they must ask for help or give up."
   ]
 }

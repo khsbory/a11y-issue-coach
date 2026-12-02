@@ -21,6 +21,6 @@
   "problem": [
     "Keyboard-only users cannot finish checkout.",
     "This is because the shipping dialog traps keyboard focus.",
-    "Impact if not fixed: Without a fix, Keyboard-only users cannot finish checkout on their own; they must ask for help or give up."
+    "Impact if not fixed: Keyboard-only users cannot finish checkout on their own; they must ask for help or give up."
   ]
 }

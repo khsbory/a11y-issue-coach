@@ -20,6 +20,6 @@
   "problem": [
     "Screen magnifier users can check the selected option without a barrier; the change is an improvement only.",
     "Observation: the selection outline has low contrast.",
-    "Impact if not fixed: Without the improvement, Screen magnifier users can continue to check the selected option independently."
+    "Expected benefit: Screen magnifier users can already check the selected option independently; the change addresses the reported observation."
   ]
 }

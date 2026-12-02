@@ -22,6 +22,6 @@
   "problem": [
     "NVDA users can confirm the save only by reopening the record.",
     "This is because the save status is not announced.",
-    "Impact if not fixed: Without a fix, NVDA users must keep reopening the record each time they need to confirm the save."
+    "Impact if not fixed: NVDA users must keep reopening the record each time they need to confirm the save."
   ]
 }

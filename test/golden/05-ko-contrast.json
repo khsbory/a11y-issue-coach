@@ -21,6 +21,6 @@
   "problem": [
     "Screen magnifier users can read the total, but with minor inconvenience.",
     "This is because the total text has low contrast.",
-    "Impact if not fixed: Without a fix, Screen magnifier users face the same inconvenience each time they read the total."
+    "Impact if not fixed: Screen magnifier users face the same inconvenience each time they read the total."
   ]
 }

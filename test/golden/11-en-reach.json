@@ -19,6 +19,6 @@
   "problem": [
     "JAWS users cannot choose a shipping option.",
     "This is because the shipping options are skipped in the tab order.",
-    "Impact if not fixed: Without a fix, JAWS users cannot choose a shipping option on their own; they must ask for help or give up."
+    "Impact if not fixed: JAWS users cannot choose a shipping option on their own; they must ask for help or give up."
   ]
 }

@@ -21,6 +21,6 @@
   "problem": [
     "Keyboard-only users can send the message only by using a mouse.",
     "This is because the Send button does not respond to keyboard activation.",
-    "Impact if not fixed: Without a fix, Keyboard-only users must keep using a mouse each time they need to send the message."
+    "Impact if not fixed: Keyboard-only users must keep using a mouse each time they need to send the message."
   ]
 }

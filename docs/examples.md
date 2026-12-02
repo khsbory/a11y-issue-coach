@@ -28,7 +28,7 @@ Fixture: [`02-ko-icon-name.json`](../test/golden/02-ko-icon-name.json). Preview 
 ```text
 NVDA users can save the form only by opening the File menu.
 This is because the save icon button is not announced.
-Impact if not fixed: Without a fix, NVDA users must keep opening the File menu each time they need to save the form.
+Impact if not fixed: NVDA users must keep opening the File menu each time they need to save the form.
 ```
 
 ### Fix
@@ -63,7 +63,7 @@ Fixture: [`06-en-activation.json`](../test/golden/06-en-activation.json). Previe
 ```text
 Keyboard-only users can send the message only by using a mouse.
 This is because the Send button does not respond to keyboard activation.
-Impact if not fixed: Without a fix, Keyboard-only users must keep using a mouse each time they need to send the message.
+Impact if not fixed: Keyboard-only users must keep using a mouse each time they need to send the message.
 ```
 
 ### Fix
@@ -97,7 +97,7 @@ Fixture: [`07-en-trap.json`](../test/golden/07-en-trap.json). Preview choice: WC
 ```text
 Keyboard-only users cannot finish checkout.
 This is because the shipping dialog traps keyboard focus.
-Impact if not fixed: Without a fix, Keyboard-only users cannot finish checkout on their own; they must ask for help or give up.
+Impact if not fixed: Keyboard-only users cannot finish checkout on their own; they must ask for help or give up.
 ```
 
 ### Fix
@@ -130,7 +130,7 @@ Fixture: [`13-en-low-contrast.json`](../test/golden/13-en-low-contrast.json). Pr
 ```text
 Screen magnifier users can read the account balance, but with minor inconvenience.
 This is because the account balance has low contrast.
-Impact if not fixed: Without a fix, Screen magnifier users face the same inconvenience each time they read the account balance.
+Impact if not fixed: Screen magnifier users face the same inconvenience each time they read the account balance.
 ```
 
 ### Fix
@@ -163,7 +163,7 @@ Fixture: [`17-ko-focus.json`](../test/golden/17-ko-focus.json). Preview choice: 
 ```text
 VoiceOver (iOS) users can review the filtered results, but with minor inconvenience.
 This is because the filter dialog does not return focus to its opener.
-Impact if not fixed: Without a fix, VoiceOver (iOS) users face the same inconvenience each time they review the filtered results.
+Impact if not fixed: VoiceOver (iOS) users face the same inconvenience each time they review the filtered results.
 ```
 
 ### Fix

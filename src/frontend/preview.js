@@ -2,19 +2,19 @@ const { SEVERITIES, audienceFor } = require('../engine');
 
 const outcomes = {
   blocked: (audience, action) => [
-    `cannot ${action}.`, `Without a fix, ${audience} cannot ${action} on their own; they must ask for help or give up.`,
+    `cannot ${action}.`, `${audience} cannot ${action} on their own; they must ask for help or give up.`,
   ],
   workaround: (audience, action, workaround) => [
     `can ${action} only by ${workaround}.`,
-    `Without a fix, ${audience} must keep ${workaround} each time they need to ${action}.`,
+    `${audience} must keep ${workaround} each time they need to ${action}.`,
   ],
   minor: (audience, action) => [
     `can ${action}, but with minor inconvenience.`,
-    `Without a fix, ${audience} face the same inconvenience each time they ${action}.`,
+    `${audience} face the same inconvenience each time they ${action}.`,
   ],
   improvement: (audience, action) => [
     `can ${action} without a barrier; the change is an improvement only.`,
-    `Without the improvement, ${audience} can continue to ${action} independently.`,
+    `${audience} can already ${action} independently; the change addresses the reported observation.`,
   ],
 };
 
@@ -49,7 +49,7 @@ function makePreview(analysis, criterionId, severityValue) {
   const cause = observed
     ? `${completion === 'improvement' ? 'Observation:' : 'This is because'} ${target} ${observed}.`
     : symptomObservations[symptom]?.(target);
-  const problem = [`${audience} ${claim}`, cause, `Impact if not fixed: ${impact}`].filter(Boolean).join('\n');
+  const problem = [`${audience} ${claim}`, cause, `${completion === 'improvement' ? 'Expected benefit' : 'Impact if not fixed'}: ${impact}`].filter(Boolean).join('\n');
   return { problem, fix: criterion.fix, severity, severityReason: analysis.severityReason, criterion, verify: criterion.verify,
     environment: [['Assistive technology', technology], ['Input method', method], ['OS', os], ['Browser/App', browser], ['Device', device]] };
 }

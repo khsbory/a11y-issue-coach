@@ -19,6 +19,6 @@
   "problem": [
     "TalkBack users cannot pay for the order.",
     "This is because the Pay button has no accessible name.",
-    "Impact if not fixed: Without a fix, TalkBack users cannot pay for the order on their own; they must ask for help or give up."
+    "Impact if not fixed: TalkBack users cannot pay for the order on their own; they must ask for help or give up."
   ]
 }

@@ -19,6 +19,6 @@
   "problem": [
     "Keyboard-only users cannot apply the filters.",
     "This is because the Apply filters button does not respond to Enter or Space.",
-    "Impact if not fixed: Without a fix, Keyboard-only users cannot apply the filters on their own; they must ask for help or give up."
+    "Impact if not fixed: Keyboard-only users cannot apply the filters on their own; they must ask for help or give up."
   ]
 }

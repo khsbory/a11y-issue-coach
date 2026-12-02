@@ -20,6 +20,6 @@
   "problem": [
     "VoiceOver (iOS) users can review the filtered results, but with minor inconvenience.",
     "This is because the filter dialog does not return focus to its opener.",
-    "Impact if not fixed: Without a fix, VoiceOver (iOS) users face the same inconvenience each time they review the filtered results."
+    "Impact if not fixed: VoiceOver (iOS) users face the same inconvenience each time they review the filtered results."
   ]
 }
