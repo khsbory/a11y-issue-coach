@@ -1,4 +1,4 @@
-const catalog = require('../data/wcag22.json');
+const { criteria: catalog } = require('../data/wcag22.json');
 const data = require('../data/rules.json');
 
 const options = rows => Object.freeze(rows.map(row => Object.freeze(row)));

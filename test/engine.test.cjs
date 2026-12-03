@@ -161,8 +161,21 @@ test('choice lists and consultant-scale wording come from engine exports', () =>
   assert.equal(SEVERITY_NOTE, "Severity uses this consultant's 4-level scale; WCAG itself defines A/AA/AAA levels, not severity.");
 });
 
+test('the WCAG catalog carries the W3C source and license notice', () => {
+  const { source, license } = require('../src/data/wcag22.json');
+  assert.deepEqual(source, {
+    title: 'Web Content Accessibility Guidelines (WCAG) 2.2',
+    url: 'https://www.w3.org/TR/2024/REC-WCAG22-20241212/',
+    status: 'W3C Recommendation, 12 December 2024',
+    copyright: 'Copyright © 2020-2024 World Wide Web Consortium. W3C® liability, trademark and document use rules apply.',
+  });
+  assert.equal(license.name, 'W3C Document License (2023 version)');
+  assert.equal(license.url, 'https://www.w3.org/copyright/document-license-2023/');
+  assert.ok(license.notice.includes(`${source.title} (${source.url})`));
+});
+
 test('the WCAG catalog contains all 55 current A/AA criteria with no Parsing entry', () => {
-  const catalog = require('../src/data/wcag22.json');
+  const { criteria: catalog } = require('../src/data/wcag22.json');
   assert.equal(catalog.length, 55);
   assert.equal(new Set(catalog.map(({ id }) => id)).size, 55);
   assert.ok(!catalog.some(({ id }) => id === '4.1.1'));
